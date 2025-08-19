@@ -1,0 +1,12 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.ActiTIME.testscript.ProjectModule"/>
+      <class name="com.ActiTIME.pom.DemoAppsTestMethod"/>
+      <class name="com.ActiTIME.testscript.TaskModule"/>
+      <class name="com.ActiTIME.testscript.CustomerModule"/>
+      <class name="com.ActiTIME.pom.TestMethodClass"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
